@@ -3,7 +3,7 @@
 > [!WARNING]
 > **This project is archived.** The lessons are kept for reference, but the notebooks can no longer be run from this repository.
 >
-> - The Fannie Mae loan data has been removed because Fannie Mae's terms restrict redistributing it. Tables and interactive charts that contained loan records were removed too; static chart images remain. If you have an older copy or a fork, please do not redistribute the data.
+> - The loan data files are no longer included in this repository. Fannie Mae's Single-Family Loan Performance Data is available directly from Fannie Mae. Static chart images remain in the notebooks.
 > - The pinned dependencies conflict with each other, are outdated, and have known security vulnerabilities. Please do not install them.
 > - On current package versions, several cells fail and two charts silently lose or mislabel their legends (the lender FICO chart in Part 1 and the ECDF chart in Part 3).
 > - In Part 3, the December 2017 loans are only those Fannie Mae acquired by the end of that month, so they are a partial sample compared with January.
