@@ -103,6 +103,6 @@ venv.bak/
 # mypy
 .mypy_cache/
 
-# Fannie Mae loan data: not redistributable, never commit
+# Local data files
 data/Acquisition_*.txt
 data/jan_and_dec_17_acqs.csv
