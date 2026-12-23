@@ -1,12 +1,22 @@
 # Practical Data Visualization with Python
 
+> [!WARNING]
+> **This project is archived.** The lessons are kept for reference, but the notebooks can no longer be run from this repository.
+>
+> - The Fannie Mae loan data has been removed because Fannie Mae's terms restrict redistributing it. Tables and interactive charts that contained loan records were removed too; static chart images remain. If you have an older copy or a fork, please do not redistribute the data.
+> - The pinned dependencies conflict with each other, are outdated, and have known security vulnerabilities. Please do not install them.
+> - On current package versions, several cells fail and two charts silently lose or mislabel their legends (the lender FICO chart in Part 1 and the ECDF chart in Part 3).
+> - In Part 3, the December 2017 loans are only those Fannie Mae acquired by the end of that month, so they are a partial sample compared with January.
+>
+> Thank you to everyone who starred, forked, and contributed. The MIT license covers the original code and text here, not third-party data or images.
+
 ## Overview
 
 *All views expressed on this site are my own and do not represent the opinions of any entity with which I have been, am now, or will be affiliated.*
 
 This repository contains all materials related to a lecture / seminar I teach on practical data visualization with python. What I mean by "practical" is that the materials herein do not focus on one particular library or data visualization method; rather, my goal is to empower the consumer of this content with the tools, heuristics, and methods needed to handle a wide variety of data visualization problems. 
 
-If you have questions, comments, or suggested alterations to these materials, please [open an issue](https://github.com/pmaji/practical-python-data-viz-guide/issues) here on GitHub. Also, don't hesitate to reach out via LinkedIn.
+This repository is read-only, so issues are closed. You are welcome to reach out via LinkedIn.
 
 ## Outline of Materials
 
@@ -86,18 +96,3 @@ There is a homework associated with these materials, for those interested. Given
 [Here is the link](https://nbviewer.jupyter.org/github/pmaji/practical-python-data-viz-guide/blob/master/notebooks/participant_hw_nb.ipynb) to the easy-to-view homework notebook. 
 <br>
 [Here is the link](https://github.com/pmaji/practical-python-data-viz-guide/blob/master/notebooks/participant_hw_nb.ipynb) to the GitHub-hosted version of the homework notebook.
-    
-## Setup Instructions
-
-- clone this repository
-- create a virtual environment using `python3 -m venv env`
-    - additional information about this [can be found here](https://packaging.python.org/guides/installing-using-pip-and-virtual-environments/)
-- activate that virtual environment using `source env/bin/activate`
-- install needed packages using `pip install -r requirements.txt`
-    - additional information about this [can be found here](https://pip.pypa.io/en/latest/user_guide/#requirements-files)
-- run an instance of jupyter lab out of your virutal env using `env/bin/jupyter-lab`
-- open and run the four main files of content for this course--one for each section:
-    - `part_1_main_nb.ipynb`
-    - `part_2_main_nb.ipynb`
-    - `part_3_main_nb.ipynb`
-    - `part_4_main_nb.ipynb`
